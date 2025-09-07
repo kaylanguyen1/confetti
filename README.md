@@ -1,0 +1,1 @@
+A birthday card I created using HTML/CSS/JavaScript for my brother's birthday that feautres animated confetti in the backgroun and some text effects. Can be edited to adjust the colors of confetti, the style of the text, aand what's written.
